@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart — BloomShop</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top shadow-sm px-4">
+  <div class="container-fluid">
+
+    <a href="index.html" class="navbar-brand logo">
+      <i class="fa-solid fa-spa"></i> BloomShop
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    
+    <div class="collapse navbar-collapse" id="navMenu">
+
+      
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.html#products">Shop</a>
+        </li>
+      </ul>
+
+      
+      <div class="d-flex align-items-center gap-3">
+        <a href="cart.html" class="cart-wrap position-relative text-dark text-decoration-none">
+          <i class="fa-solid fa-cart-shopping"></i>
+
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                id="cartCount">
+            0
+          </span>
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- CART SECTION -->
+<div class="container py-5">
+
+  <h2 class="text-center mb-4">
+    Your <span class="text-danger">Cart</span>
+  </h2>
+
+  
+  <div class="row justify-content-center">
+
+    <div class="col-12 col-md-6 col-lg-5">
+
+      <div class="card shadow-sm p-4">
+
+       
+        <h5 class="mb-3">
+          <i class="fa-solid fa-receipt"></i> Order Summary
+        </h5>
+
+        <hr>
+
+        <div class="d-flex justify-content-between mb-2">
+          <span>Subtotal</span>
+          <span id="subtotal">$0.00</span>
+        </div>
+     
+        <div class="d-flex justify-content-between mb-3">
+          <span>Delivery</span>
+          <span id="delivery">FREE</span>
+        </div>
+
+        <hr>
+        
+        <div class="d-flex justify-content-between mb-4">
+          <strong class="text-danger">Total</strong>
+          <strong class="text-danger" id="total">$0.00</strong>
+        </div>
+       
+        <button class="btn btn-danger w-100 mb-3" onclick="checkout()">
+          <i class="fa-solid fa-lock"></i> Checkout
+        </button>
+
+        <button class="btn btn-outline-secondary w-100 mb-3" onclick="clearCart()">
+          <i class="fa-solid fa-trash"></i> Clear Cart
+        </button>
+
+        
+        <a href="index.html#products" class="d-block text-center text-danger text-decoration-none">
+          ← Continue Shopping
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- FOOTER -->
+<footer class="footer mt-5">
+
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-12 col-md-3">
+        <h4>BloomShop</h4>
+        <p>Fresh flowers for every moment.<br>Delivered with love.</p>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h5>Shop</h5>
+        <ul class="list-unstyled">
+          <li>All Flowers</li>
+          <li>Bouquets</li>
+          <li>Plants</li>
+          <li>Gifts</li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h5>Help</h5>
+        <ul class="list-unstyled">
+          <li>Track Order</li>
+          <li>Delivery Info</li>
+          <li>Returns</li>
+          <li>Contact Us</li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h5>Company</h5>
+        <ul class="list-unstyled">
+          <li>About Us</li>
+          <li>Blog</li>
+          <li>Careers</li>
+          <li>Privacy Policy</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="cart.js"></script>
+
+</body>
+</html>
